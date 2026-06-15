@@ -4,15 +4,12 @@ import { useInView } from "react-intersection-observer";
 
 import Navbar from "./Components/Navbar";
 
-import RankPage from "./Components/RankPage";
+import RutasPage from "./Components/RUTAS";
+
 import AdminPage from "./Components/AdminPage";
 
-import VentasSeguros from "./Components/ventasseguros";
-import VetasConsumos from "./Components/vetasconsumos";
-import VentasTarjetas from "./Components/ventastarjetas";
-import Tusganancias from "./Components/tusganancias";
-import Ganamas from "./Components/Ganamas";
 import Footer from "./Components/Footer";
+
 import FloatingButtons from "./Components/FloatingButtons";
 
 
@@ -42,8 +39,8 @@ function App() {
     <>
       <Navbar />
       <main>
-        <AnimatedSection id="RankPage" delay={0.1}>
-          <RankPage />
+        <AnimatedSection id="RUTAS" delay={0.1}>
+          <RutasPage />
         </AnimatedSection> 
 
         <AnimatedSection id="AdminPage" delay={0.2}>
@@ -51,21 +48,7 @@ function App() {
         </AnimatedSection> 
 
 
-        <AnimatedSection id="ventasseguros" delay={0.4}>
-          <VentasSeguros />
-        </AnimatedSection>
 
-        <AnimatedSection id="vetasconsumos" delay={0.6}>
-          <VetasConsumos />
-        </AnimatedSection>
-
-        <AnimatedSection id="ventastarjetas" delay={0.8}>
-          <VentasTarjetas />
-        </AnimatedSection>
-
-        <AnimatedSection id="ganamas" delay={1.0}>
-          <Ganamas />
-        </AnimatedSection>
       </main>
 
       <FloatingButtons />

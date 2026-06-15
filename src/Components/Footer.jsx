@@ -8,10 +8,10 @@ const Footer = () => {
    
 
     <div className="w-full md:w-1/4 text-center">
-  <h1 className="font-semibold text-3xl pb-2">VENTAS CEDIG</h1>
+  <h1 className="font-semibold text-3xl pb-2">ROUTER</h1>
   <hr className="border-t-2 border-gray-300 w-64 mx-auto mb-2" />
   <p className="text-lg">
-    GANA MÁS<br />
+    CER<br />
 
 
     

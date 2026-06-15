@@ -33,24 +33,24 @@ const Navbar = () => {
 
       <div className="flex flex-col items-center cursor-pointer text-center">
         <Link to="tusganancias" spy={true} smooth={true} duration={500}>
-          <h1 className="text-2xl font-semibold">CEDIG TRACKER</h1>
+          <h1 className="text-2xl font-semibold">ENRUTADOR</h1>
         </Link>
         <div className="w-64 h-[2px] bg-white my-2"></div>
         <p className="text-sm leading-tight">
-        Hecho por lalo<br />
+        CENTRO ESPECIALIZADO DE RECUPERACIÓN<br />
           
         </p>
       </div>
       <nav className="hidden lg:flex flex-row items-center text-lg font-medium gap-8">
 
                 <Link
-          to="tusganancias"
+          to="RUTAS"
           spy={true}
           smooth={true}
           duration={500}
           className="hover:text-[#1973E7] transition-all cursor-pointer"
         >
-                      GANANCIAS
+                      RUTAS
           </Link>
 
 
@@ -61,46 +61,7 @@ const Navbar = () => {
           duration={500}
           className="hover:text-[#1973E7] transition-all cursor-pointer"
         >
-                      SEGUROS
-          </Link>
-
-        <Link
-          to="consumos"
-          spy={true}
-          smooth={true}
-          duration={500}
-          offset={-80}
-          className="flex flex-col items-center text-center hover:text-[#1973E7] transition-all cursor-pointer"
-        >
-          CONSUMOS
-          <br />
-          <span className="flex flex-col items-center text-center hover:text-[#1973E7] transition-all cursor-pointer">
-            Y EFI
-          </span>
-        </Link>
-
-
-          <Link
-            to="tarjetas"
-            spy={true}
-            smooth={true}
-            duration={500}
-            className="hover:text-[#1973E7] transition-all cursor-pointer"
-          >
-            TARJETAS
-          </Link>
-
-
-      
-
-          <Link
-            to="ganamas"
-            spy={true}
-            smooth={true}
-            duration={500}
-            className="hover:text-[#1973E7] transition-all cursor-pointer"
-          >
-              GANA MAS
+                      EXPORTAR
           </Link>
 
                   </nav>
@@ -129,7 +90,7 @@ const Navbar = () => {
           duration={500}
           className="hover:text-[#1973E7] transition-all cursor-pointer"
         >
-                      Ganancias
+                      RUTAS
           </Link>
 
           <Link
@@ -140,42 +101,7 @@ const Navbar = () => {
             className=" hover:text-hoverColor transition-all cursor-pointer"
             onClick={closeMenu}
           >
-            SEGUROS
-          </Link>
-
-          <Link
-            to="consumos"
-            spy={true}
-            smooth={true}
-            duration={500}
-            className=" hover:text-hoverColor transition-all cursor-pointer"
-            onClick={closeMenu}
-          >
-            CONSUMOS
-          </Link>
-
-          <Link
-            to="tarjetas"
-            spy={true}
-            smooth={true}
-            duration={500}
-            className=" hover:text-hoverColor transition-all cursor-pointer"
-            onClick={closeMenu}
-          >
-            TARJETAS
-          </Link>
-
-          <Link
-            to="ganamas"
-            spy={true}
-            smooth={true}
-            duration={500}
-            className=" hover:text-hoverColor transition-all cursor-pointer"
-            onClick={closeMenu}
-          >
-
-                        GANA MAS
-       
+            EXPORTAR
           </Link>
 
 
